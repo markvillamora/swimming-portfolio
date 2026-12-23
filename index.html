@@ -45,6 +45,7 @@ a.p:hover{text-decoration-thickness:2px}
 .who{margin-top:14px;font-weight:600}
 .apply{margin-top:20px;padding-left:14px;border-left:4px solid var(--red);font-size:16px;line-height:1.5}
 .t p+p{margin-top:14px}
+.aim{font-size:27px;line-height:1.36;font-weight:700;color:var(--navy);max-width:28ch;margin-top:36px;text-wrap:balance}
 .m{display:grid;gap:14px;align-content:start}
 .duo{display:flex;gap:14px}.duo .b{flex:889}.duo .s{flex:800}
 /* fit */
@@ -135,11 +136,11 @@ dialog::backdrop{background:rgba(10,24,38,.82)}
 #ph p{margin-top:10px;text-align:center;max-width:70ch;margin-inline:auto}
 #ph .btn{position:fixed;right:16px;top:14px;background:#fff;border-color:#fff;color:var(--navy)}
 @media(max-width:1000px){.story br{display:none}.story{text-wrap:balance}}
-@media(max-width:1000px){.hero .btns{gap:8px}.hero .btn{font-size:15px;padding:12px 14px;white-space:nowrap}.top nav{display:none}.fit{grid-template-columns:1fr 1fr}.hero{column-gap:32px}.edu,.two{gap:36px}}
+@media(max-width:1000px){.hero .btns{gap:8px}.hero .btn{font-size:15px;padding:12px 14px;white-space:nowrap}.top nav{display:none}.fit{grid-template-columns:1fr 1fr}.hero{column-gap:32px;grid-template-areas:"a m" "t t"}.hero .t{columns:2;column-gap:32px}.t p{break-inside:avoid}.aim{font-size:21px;margin-top:22px}.edu,.two{gap:36px}}
 @media(max-width:760px){
 body{font-size:17px}.wrap{padding-inline:20px}.sec{padding-block:48px}
 .sec+.sec .wrap::before{margin-top:-48px;padding-bottom:48px}
-.hero{grid-template-columns:1fr;grid-template-areas:"a" "m" "t";padding-block:28px 48px}.hero .m{margin-top:26px}.hero .t{margin-top:22px}
+.hero{grid-template-columns:1fr;grid-template-areas:"a" "m" "t";padding-block:28px 48px}.hero .m{margin-top:26px}.aim{font-size:21px;margin-top:24px}.hero .t{margin-top:22px;columns:auto}
 .fit{grid-template-columns:1fr;gap:20px;margin-top:22px}
 .swim{padding-block:44px 48px}
 .sg,.edu,.how,.act,.two,.vr,.gr,.eg{grid-template-columns:1fr;gap:28px}
@@ -178,11 +179,13 @@ table,tbody,tr,td{display:block;width:auto!important}tr{border-top:1px solid var
 <div class="m">
 <div class="duo"><figure class="s"><button class="z" type="button" aria-label="Enlarge photo: On match day in Taipei, 2026"><img src="img/hero-solo.jpg" alt="Mark Villamora jogging across the pitch in team kit and sunglasses, holding a phone" width="1120" height="1400"></button><figcaption>On match day in Taipei, 2026</figcaption></figure><figure class="b"><button class="z" type="button" aria-label="Enlarge photo: Swimming instructor at USB游泳大學, Taichung"><img src="img/swim-back.jpg" alt="Mark Villamora from behind at the poolside at night, in a swim cap, pulling on pink goggles" width="1080" height="1215"></button><figcaption>Swimming instructor at <span lang="zh-Hant">USB游泳大學</span>, Taichung</figcaption></figure></div>
 <figure class=""><button class="z" type="button" aria-label="Enlarge photo: With players of the Philippine national team, Taipei, 2026"><img src="img/hero-mark.jpg" alt="Mark Villamora laughing with Philippine rugby players, seen from behind, at the stadium in Taipei" width="1800" height="1200"></button><figcaption>With players of the Philippine national team, Taipei, 2026</figcaption></figure>
+<p class="aim">I want to create sport and leisure programs that keep people healthy and bring them together.</p>
 </div>
 <div class="t">
-<p>My father was a swimming athlete, and that is why I kept going back to the pool. I trained with a university team in South Korea, taught eight international law students in Taichung, and swam with another university team in Kaohsiung.</p>
-<p>I am far from being a swimming athlete like my father, but what excites me is working with athletes. Even in rugby, my favorite part is recovery time in the pool. It is where the team socializes, and where I get to know the athletes and build a connection with them, beyond work and training.</p>
-<p>As a national rugby team manager, I learned to study athletes closely and turn what I see into a plan. I want to learn how to do that for swimmers.</p>
+<p>My father was a swimming athlete, and that is why I kept going back to the pool. I trained with a university team in South Korea, swam with another in Kaohsiung, and taught basic swimming to eight international law students in Taichung.</p>
+<p>After our swims in Taichung, my students and I would go to the sauna and the hot and cold plunge, then debrief and watch videos to improve. Looking back, it was a small health and leisure program.</p>
+<p>I am far from being a swimming athlete like my father, but what excites me is working with athletes. Even in rugby, my favorite part is recovery time in the pool, where the team socializes and I get to know the athletes beyond work and training.</p>
+<p>Managing national teams has taught me how to organize people. Now I want to learn how to plan, design and manage health and leisure programs properly.</p>
 <p>My passion for sports began as a young sports writer competing at age 11. It grew all the way to the 2026 Asian Games in Japan, where I supported the team as coordinator.</p>
 </div>
 </section>
@@ -217,7 +220,7 @@ table,tbody,tr,td{display:block;width:auto!important}tr{border-top:1px solid var
 <li><figure class=""><button class="z" type="button" aria-label="Enlarge photo: In the practice lane, August 2026"><img src="img/swim-kaohsiung.jpg" alt="Mark Villamora from behind in a swim cap and goggles, facing the practice lane of an outdoor pool in Kaohsiung" width="885" height="1239" loading="lazy"></button><figcaption>In the practice lane, August 2026</figcaption></figure><div><h3>Kaohsiung, 2026</h3><p>Observed and swam with the university swimming team that trains at <a class="p" href="https://en.wikipedia.org/wiki/Kaohsiung_City_Lingya_Sports_Center" target="_blank" rel="noopener">Lingya Sports Center</a>, during my internship at National Kaohsiung Normal University.</p></div></li>
 </ul>
 <div class="close"><div><h3>At home in Quezon City</h3><p>I swim for recreation at Celebrity Sports Plaza and at Atencio-Libunao Hall in UP Diliman, where I also sometimes trained with UP’s UAAP swimming varsity.</p></div>
-<p class="next">In Hsinchu, I want to learn how a tiered coaching program helps swimmers at every level improve, and bring to swimmers the careful observation I use with rugby players.</p></div>
+<p class="next">In Hsinchu, I want to learn how a local swimming facility is run day to day, and how its programs keep people of every level healthy and coming back.</p></div>
 </div></section>
 <div class="rope" aria-hidden="true"><i></i><i></i><i></i></div>
 
